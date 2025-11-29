@@ -1,0 +1,41 @@
+{
+  "overall_metrics": {
+    "total_spend": 2105579.9,
+    "total_impressions": 1190236513,
+    "total_clicks": 15071264,
+    "total_purchases": 341144,
+    "total_revenue": 12265700.72,
+    "cpc": 0.14,
+    "ctr": 1.266,
+    "cvr": 2.264,
+    "roas": 5.825
+  },
+  "by_platform": {
+    "Facebook": {
+      "total_spend": 1068612.07,
+      "total_impressions": 600117949,
+      "total_clicks": 7929664,
+      "total_purchases": 177478,
+      "total_revenue": 6379168.24,
+      "cpc": 0.135,
+      "ctr": 1.321,
+      "cvr": 2.238,
+      "roas": 5.97
+    },
+    "Instagram": {
+      "total_spend": 1036967.83,
+      "total_impressions": 590118564,
+      "total_clicks": 7141600,
+      "total_purchases": 163666,
+      "total_revenue": 5886532.48,
+      "cpc": 0.145,
+      "ctr": 1.21,
+      "cvr": 2.292,
+      "roas": 5.677
+    }
+  },
+  "notes": [
+    "These insights are auto-generated from the raw Facebook ads dataset.",
+    "Column names were inferred; please adjust mapping in the code if needed."
+  ]
+}

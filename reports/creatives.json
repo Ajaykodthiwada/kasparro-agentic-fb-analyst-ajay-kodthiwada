@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "objective": "Drive purchases of comfort undergarments",
+    "target_audience": "Women aged 18-35 in urban areas",
+    "angle": "Everyday comfort + breathable fabric",
+    "primary_text": "All-day comfort starts underneath. Try our ultra-soft, breathable undergarments designed for long workdays and late-night plans.",
+    "headline": "Comfort That Moves With You",
+    "platform_recommendation": "Facebook + Instagram Feed",
+    "reason": "Based on current performance metrics from the undergarments ads dataset. Overall ROAS is approximately 5.825x. Focused on broad audience awareness with a comfort-first message."
+  },
+  {
+    "id": 2,
+    "objective": "Retarget cart abandoners and website visitors",
+    "target_audience": "Warm audience – recent website visitors and add-to-cart users",
+    "angle": "Social proof + limited-time offer",
+    "primary_text": "You were so close 👀 Thousands already switched to our best-selling undergarments. Complete your purchase now and unlock an exclusive discount.",
+    "headline": "Still Thinking About Comfort?",
+    "platform_recommendation": "Instagram Stories + Facebook Retargeting",
+    "reason": "Based on current performance metrics from the undergarments ads dataset. Overall ROAS is approximately 5.825x. Retargeting typically yields stronger ROAS; this creative leans on urgency and social proof."
+  },
+  {
+    "id": 3,
+    "objective": "Upsell higher AOV bundles",
+    "target_audience": "Existing customers from last 90 days",
+    "angle": "Bundle savings + premium feel",
+    "primary_text": "Love our undergarments? Upgrade to our premium comfort bundle and save more on every piece – softness, stretch, and support in one pack.",
+    "headline": "Upgrade Your Top Drawer",
+    "platform_recommendation": "Facebook Custom Audiences",
+    "reason": "Based on current performance metrics from the undergarments ads dataset. Overall ROAS is approximately 5.825x. Designed for high-intent buyers to increase average order value."
+  }
+]
